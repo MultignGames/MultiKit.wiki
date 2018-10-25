@@ -8,7 +8,8 @@
 - [[Configure weapon properties (model, stats, etc)]]
 
 ### Class Framework
-Any folders that include the naming convention of "Engine" should **not ** be modified unless you have experience with C++. 
+Any folders that include the naming convention of "Engine" should **not** be modified unless you have experience with C++. 
+
 
 
 
